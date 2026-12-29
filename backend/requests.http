@@ -1,0 +1,22 @@
+@baseUrl = http://127.0.0.1:3000
+
+### Day 1 - Health
+GET {{baseUrl}}/health
+
+### Day 1 - Welcome
+GET {{baseUrl}}/welcome
+
+### Day 1 - Version
+GET {{baseUrl}}/version
+
+### List all customers
+GET {{baseUrl}}/customers
+
+### Find customer 1001
+GET {{baseUrl}}/customers/1001
+
+### Find customer 1002
+GET {{baseUrl}}/customers/1002
+
+### Missing customer - expect 404
+GET {{baseUrl}}/customers/9999

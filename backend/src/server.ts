@@ -35,5 +35,11 @@ async function start() {
     process.exit(1);
   }
 }
+import { customerRoutes } from "./routes/customer.routes.js";
+
+// After creating app and before start()
+app.register(customerRoutes);
+
+
 
 start();
